@@ -1,5 +1,16 @@
 [
   {
+    "guid": "0a177a5a-0ca3-4658-a601-119e2aeaece4",
+    "title": "Morning Pulse - January 01, 2027",
+    "description": "Morning Pulse for January 01, 2027. Top stories from NYT, Markets, Tech, and more - fact-checked and research-backed.",
+    "pub_date": "Fri, 01 Jan 2027 07:47:08 +0000",
+    "url": "https://cnu1812.github.io/news-analyzer/podcasts/morning_pulse_2027-01-01.mp3",
+    "length": 19535037,
+    "duration": 2441,
+    "type": "audio/mpeg",
+    "image": "https://image.pollinations.ai/prompt/Hyper-realistic%203D%20render%2C%20Fierce%20automotive%20trade%20war%20ignites%20under%20heavy%20steel%20tariffs%2C%20high%20resolution%2C%204k%2C%20trending%20on%20artstation?width=1400&height=1400&nologo=true&seed=360544&key=sk_X9Y2mZS39a1zUbReBwr1N3DatiFirKUJ"
+  },
+  {
     "guid": "4cd0a38a-1b6f-4703-8bc6-0fe78652003d",
     "title": "Morning Pulse - December 31, 2026",
     "description": "Morning Pulse for December 31, 2026. Top stories from NYT, Markets, Tech, and more - fact-checked and research-backed.",
